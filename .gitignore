@@ -1,0 +1,23 @@
+# Audio data — too large for git
+data/players/
+
+# Model checkpoints
+checkpoints/
+
+# Generated outputs
+outputs/
+
+# Voice input recordings
+*.m4a
+*.mp3
+*.aac
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Downloaded model weights (HuggingFace cache)
+*.bin
+*.safetensors

@@ -1,0 +1,849 @@
+# Tennis player audio collection config
+#
+# grunt_quality: high = known frequent/loud grunter (prioritize these)
+#                medium = occasional grunt
+#                low = rare grunt
+#
+# For each player the scraper will:
+#   - Search YouTube for grunt_queries → save to data/players/{slug}/grunts/
+#   - Search YouTube for voice_queries → save to data/players/{slug}/voice/
+
+# ---------------------------------------------------------------------------
+# Specifically requested players
+# ---------------------------------------------------------------------------
+requested:
+  - slug: roger_federer
+    display_name: Roger Federer
+    grunt_quality: medium
+    grunt_queries:
+      - "Roger Federer grunt compilation"
+      - "Roger Federer grunting only sounds"
+    voice_queries:
+      - "Roger Federer press conference interview 2023"
+      - "Roger Federer retirement speech"
+
+  - slug: rafael_nadal
+    display_name: Rafael Nadal
+    grunt_quality: high
+    grunt_queries:
+      - "Rafael Nadal grunt compilation"
+      - "Nadal grunting sounds only"
+      - "Rafael Nadal loudest grunts"
+    voice_queries:
+      - "Rafael Nadal press conference interview English"
+      - "Rafael Nadal speech interview 2023"
+
+  - slug: david_ferrer
+    display_name: David Ferrer
+    grunt_quality: medium
+    grunt_queries:
+      - "David Ferrer grunt compilation"
+      - "David Ferrer grunting sounds"
+    voice_queries:
+      - "David Ferrer interview press conference"
+      - "David Ferrer retirement speech"
+
+  - slug: maria_sharapova
+    display_name: Maria Sharapova
+    grunt_quality: high
+    grunt_queries:
+      - "Maria Sharapova grunt compilation"
+      - "Sharapova loudest grunts compilation"
+      - "Maria Sharapova shriek sounds only"
+    voice_queries:
+      - "Maria Sharapova press conference interview"
+      - "Maria Sharapova speech 2019"
+
+  - slug: serena_williams
+    display_name: Serena Williams
+    grunt_quality: high
+    grunt_queries:
+      - "Serena Williams grunt compilation"
+      - "Serena Williams grunting sounds only"
+      - "Serena Williams loudest grunts"
+    voice_queries:
+      - "Serena Williams press conference interview"
+      - "Serena Williams speech retirement"
+
+  - slug: bernabe_zapata_miralles
+    display_name: Bernabe Zapata Miralles
+    grunt_quality: high
+    grunt_queries:
+      - "Bernabe Zapata Miralles grunt compilation"
+      - "Zapata Miralles grunting loudest ATP"
+    voice_queries:
+      - "Bernabe Zapata Miralles interview press conference"
+      - "Zapata Miralles ATP interview"
+
+# ---------------------------------------------------------------------------
+# ATP Top 100 (2025)
+# ---------------------------------------------------------------------------
+atp:
+  - slug: carlos_alcaraz
+    display_name: Carlos Alcaraz
+    grunt_quality: high
+    grunt_queries:
+      - "Carlos Alcaraz match highlights grunt 2024"
+      - "Alcaraz intense rally grunting shots"
+    voice_queries:
+      - "Carlos Alcaraz press conference interview English"
+
+  - slug: jannik_sinner
+    display_name: Jannik Sinner
+    grunt_quality: medium
+    grunt_queries:
+      - "Jannik Sinner match highlights grunt"
+      - "Sinner ATP rally best shots"
+    voice_queries:
+      - "Jannik Sinner press conference interview English"
+
+  - slug: alexander_zverev
+    display_name: Alexander Zverev
+    grunt_quality: medium
+    grunt_queries:
+      - "Alexander Zverev match highlights grunt"
+      - "Zverev ATP rally shots"
+    voice_queries:
+      - "Alexander Zverev press conference interview"
+
+  - slug: novak_djokovic
+    display_name: Novak Djokovic
+    grunt_quality: high
+    grunt_queries:
+      - "Novak Djokovic match highlights grunt 2023"
+      - "Djokovic Wimbledon highlights grunting"
+    voice_queries:
+      - "Novak Djokovic press conference interview"
+
+  - slug: felix_auger_aliassime
+    display_name: Felix Auger-Aliassime
+    grunt_quality: medium
+    grunt_queries:
+      - "Felix Auger-Aliassime match highlights grunt"
+    voice_queries:
+      - "Felix Auger-Aliassime press conference interview"
+
+  - slug: taylor_fritz
+    display_name: Taylor Fritz
+    grunt_quality: high
+    grunt_queries:
+      - "Taylor Fritz match highlights grunt"
+      - "Taylor Fritz grunting ATP rally"
+    voice_queries:
+      - "Taylor Fritz press conference interview"
+
+  - slug: alex_de_minaur
+    display_name: Alex De Minaur
+    grunt_quality: medium
+    grunt_queries:
+      - "Alex De Minaur match highlights grunt"
+    voice_queries:
+      - "Alex De Minaur press conference interview"
+
+  - slug: lorenzo_musetti
+    display_name: Lorenzo Musetti
+    grunt_quality: medium
+    grunt_queries:
+      - "Lorenzo Musetti match highlights grunt"
+    voice_queries:
+      - "Lorenzo Musetti interview press conference"
+
+  - slug: ben_shelton
+    display_name: Ben Shelton
+    grunt_quality: high
+    grunt_queries:
+      - "Ben Shelton match highlights grunt scream"
+      - "Ben Shelton US Open highlights grunting"
+    voice_queries:
+      - "Ben Shelton press conference interview"
+
+  - slug: jack_draper
+    display_name: Jack Draper
+    grunt_quality: medium
+    grunt_queries:
+      - "Jack Draper match highlights grunt"
+    voice_queries:
+      - "Jack Draper press conference interview"
+
+  - slug: alexander_bublik
+    display_name: Alexander Bublik
+    grunt_quality: medium
+    grunt_queries:
+      - "Alexander Bublik match highlights grunt"
+    voice_queries:
+      - "Alexander Bublik interview press conference"
+
+  - slug: casper_ruud
+    display_name: Casper Ruud
+    grunt_quality: medium
+    grunt_queries:
+      - "Casper Ruud match highlights grunt"
+    voice_queries:
+      - "Casper Ruud press conference interview"
+
+  - slug: daniil_medvedev
+    display_name: Daniil Medvedev
+    grunt_quality: medium
+    grunt_queries:
+      - "Daniil Medvedev match highlights grunt"
+    voice_queries:
+      - "Daniil Medvedev press conference interview"
+
+  - slug: alejandro_davidovich_fokina
+    display_name: Alejandro Davidovich Fokina
+    grunt_quality: high
+    grunt_queries:
+      - "Alejandro Davidovich Fokina match highlights grunt"
+      - "Davidovich Fokina ATP grunting rally"
+    voice_queries:
+      - "Davidovich Fokina interview press conference"
+
+  - slug: holger_rune
+    display_name: Holger Rune
+    grunt_quality: high
+    grunt_queries:
+      - "Holger Rune match highlights grunt scream"
+      - "Rune ATP grunting rally"
+    voice_queries:
+      - "Holger Rune press conference interview"
+
+  - slug: andrey_rublev
+    display_name: Andrey Rublev
+    grunt_quality: high
+    grunt_queries:
+      - "Andrey Rublev match highlights grunt"
+      - "Rublev grunting intense rally ATP"
+    voice_queries:
+      - "Andrey Rublev press conference interview"
+
+  - slug: karen_khachanov
+    display_name: Karen Khachanov
+    grunt_quality: medium
+    grunt_queries:
+      - "Karen Khachanov match highlights grunt"
+    voice_queries:
+      - "Karen Khachanov press conference interview"
+
+  - slug: jiri_lehecka
+    display_name: Jiri Lehecka
+    grunt_quality: medium
+    grunt_queries:
+      - "Jiri Lehecka match highlights grunt"
+    voice_queries:
+      - "Jiri Lehecka interview press conference"
+
+  - slug: tommy_paul
+    display_name: Tommy Paul
+    grunt_quality: medium
+    grunt_queries:
+      - "Tommy Paul match highlights grunt"
+    voice_queries:
+      - "Tommy Paul press conference interview"
+
+  - slug: francisco_cerundolo
+    display_name: Francisco Cerundolo
+    grunt_quality: medium
+    grunt_queries:
+      - "Francisco Cerundolo match highlights grunt"
+    voice_queries:
+      - "Francisco Cerundolo interview press conference"
+
+  - slug: denis_shapovalov
+    display_name: Denis Shapovalov
+    grunt_quality: medium
+    grunt_queries:
+      - "Denis Shapovalov match highlights grunt"
+    voice_queries:
+      - "Denis Shapovalov press conference interview"
+
+  - slug: frances_tiafoe
+    display_name: Frances Tiafoe
+    grunt_quality: medium
+    grunt_queries:
+      - "Frances Tiafoe match highlights grunt"
+    voice_queries:
+      - "Frances Tiafoe press conference interview"
+
+  - slug: stefanos_tsitsipas
+    display_name: Stefanos Tsitsipas
+    grunt_quality: medium
+    grunt_queries:
+      - "Stefanos Tsitsipas match highlights grunt"
+    voice_queries:
+      - "Stefanos Tsitsipas press conference interview"
+
+  - slug: arthur_fils
+    display_name: Arthur Fils
+    grunt_quality: medium
+    grunt_queries:
+      - "Arthur Fils match highlights grunt"
+    voice_queries:
+      - "Arthur Fils interview press conference"
+
+  - slug: grigor_dimitrov
+    display_name: Grigor Dimitrov
+    grunt_quality: medium
+    grunt_queries:
+      - "Grigor Dimitrov match highlights grunt"
+    voice_queries:
+      - "Grigor Dimitrov press conference interview"
+
+  - slug: sebastian_baez
+    display_name: Sebastian Baez
+    grunt_quality: medium
+    grunt_queries:
+      - "Sebastian Baez match highlights grunt"
+    voice_queries:
+      - "Sebastian Baez interview press conference"
+
+  - slug: matteo_berrettini
+    display_name: Matteo Berrettini
+    grunt_quality: high
+    grunt_queries:
+      - "Matteo Berrettini match highlights grunt"
+      - "Berrettini Wimbledon highlights grunting"
+    voice_queries:
+      - "Matteo Berrettini press conference interview"
+
+  - slug: giovanni_mpetshi_perricard
+    display_name: Giovanni Mpetshi Perricard
+    grunt_quality: high
+    grunt_queries:
+      - "Giovanni Mpetshi Perricard match highlights grunt"
+      - "Mpetshi Perricard serve grunt ATP"
+    voice_queries:
+      - "Giovanni Mpetshi Perricard interview"
+
+  - slug: tomas_martin_etcheverry
+    display_name: Tomas Martin Etcheverry
+    grunt_quality: medium
+    grunt_queries:
+      - "Tomas Etcheverry match highlights grunt"
+    voice_queries:
+      - "Tomas Etcheverry interview press conference"
+
+  - slug: matteo_arnaldi
+    display_name: Matteo Arnaldi
+    grunt_quality: medium
+    grunt_queries:
+      - "Matteo Arnaldi match highlights grunt"
+    voice_queries:
+      - "Matteo Arnaldi interview press conference"
+
+  - slug: gael_monfils
+    display_name: Gael Monfils
+    grunt_quality: medium
+    grunt_queries:
+      - "Gael Monfils match highlights grunt"
+    voice_queries:
+      - "Gael Monfils press conference interview"
+
+  - slug: hubert_hurkacz
+    display_name: Hubert Hurkacz
+    grunt_quality: medium
+    grunt_queries:
+      - "Hubert Hurkacz match highlights grunt"
+    voice_queries:
+      - "Hubert Hurkacz press conference interview"
+
+  - slug: marin_cilic
+    display_name: Marin Cilic
+    grunt_quality: medium
+    grunt_queries:
+      - "Marin Cilic match highlights grunt"
+    voice_queries:
+      - "Marin Cilic press conference interview"
+
+  - slug: roberto_bautista_agut
+    display_name: Roberto Bautista Agut
+    grunt_quality: medium
+    grunt_queries:
+      - "Roberto Bautista Agut match highlights grunt"
+    voice_queries:
+      - "Roberto Bautista Agut interview press conference"
+
+  - slug: pablo_carreno_busta
+    display_name: Pablo Carreno Busta
+    grunt_quality: medium
+    grunt_queries:
+      - "Pablo Carreno Busta match highlights grunt"
+    voice_queries:
+      - "Pablo Carreno Busta interview press conference"
+
+  - slug: lorenzo_sonego
+    display_name: Lorenzo Sonego
+    grunt_quality: high
+    grunt_queries:
+      - "Lorenzo Sonego grunt compilation"
+      - "Lorenzo Sonego grunting loudest ATP"
+    voice_queries:
+      - "Lorenzo Sonego interview press conference"
+
+  - slug: jaume_munar
+    display_name: Jaume Munar
+    grunt_quality: high
+    grunt_queries:
+      - "Jaume Munar grunt compilation"
+      - "Jaume Munar grunting ATP"
+    voice_queries:
+      - "Jaume Munar interview press conference"
+
+  - slug: ugo_humbert
+    display_name: Ugo Humbert
+    grunt_quality: medium
+    grunt_queries:
+      - "Ugo Humbert match highlights grunt"
+    voice_queries:
+      - "Ugo Humbert interview press conference"
+
+  - slug: brandon_nakashima
+    display_name: Brandon Nakashima
+    grunt_quality: medium
+    grunt_queries:
+      - "Brandon Nakashima match highlights grunt"
+    voice_queries:
+      - "Brandon Nakashima interview press conference"
+
+  - slug: tomas_machac
+    display_name: Tomas Machac
+    grunt_quality: medium
+    grunt_queries:
+      - "Tomas Machac match highlights grunt"
+    voice_queries:
+      - "Tomas Machac interview press conference"
+
+  - slug: cameron_norrie
+    display_name: Cameron Norrie
+    grunt_quality: medium
+    grunt_queries:
+      - "Cameron Norrie match highlights grunt"
+    voice_queries:
+      - "Cameron Norrie press conference interview"
+
+  - slug: nuno_borges
+    display_name: Nuno Borges
+    grunt_quality: medium
+    grunt_queries:
+      - "Nuno Borges match highlights grunt"
+    voice_queries:
+      - "Nuno Borges interview press conference"
+
+  - slug: sebastian_korda
+    display_name: Sebastian Korda
+    grunt_quality: medium
+    grunt_queries:
+      - "Sebastian Korda match highlights grunt"
+    voice_queries:
+      - "Sebastian Korda press conference interview"
+
+  - slug: miomir_kecmanovic
+    display_name: Miomir Kecmanovic
+    grunt_quality: medium
+    grunt_queries:
+      - "Miomir Kecmanovic match highlights grunt"
+    voice_queries:
+      - "Miomir Kecmanovic interview"
+
+  - slug: alexei_popyrin
+    display_name: Alexei Popyrin
+    grunt_quality: medium
+    grunt_queries:
+      - "Alexei Popyrin match highlights grunt"
+    voice_queries:
+      - "Alexei Popyrin interview press conference"
+
+  - slug: alejandro_tabilo
+    display_name: Alejandro Tabilo
+    grunt_quality: medium
+    grunt_queries:
+      - "Alejandro Tabilo match highlights grunt"
+    voice_queries:
+      - "Alejandro Tabilo interview press conference"
+
+  - slug: jan_lennard_struff
+    display_name: Jan-Lennard Struff
+    grunt_quality: medium
+    grunt_queries:
+      - "Jan-Lennard Struff match highlights grunt"
+    voice_queries:
+      - "Jan-Lennard Struff interview press conference"
+
+  - slug: botic_van_de_zandschulp
+    display_name: Botic Van De Zandschulp
+    grunt_quality: medium
+    grunt_queries:
+      - "Botic Van De Zandschulp match highlights grunt"
+    voice_queries:
+      - "Botic Van De Zandschulp interview"
+
+  - slug: cristian_garin
+    display_name: Cristian Garin
+    grunt_quality: medium
+    grunt_queries:
+      - "Cristian Garin match highlights grunt"
+    voice_queries:
+      - "Cristian Garin interview press conference"
+
+  - slug: mariano_navone
+    display_name: Mariano Navone
+    grunt_quality: medium
+    grunt_queries:
+      - "Mariano Navone match highlights grunt"
+    voice_queries:
+      - "Mariano Navone interview"
+
+  - slug: laslo_djere
+    display_name: Laslo Djere
+    grunt_quality: medium
+    grunt_queries:
+      - "Laslo Djere match highlights grunt"
+    voice_queries:
+      - "Laslo Djere interview press conference"
+
+# ---------------------------------------------------------------------------
+# WTA Top 100 (2025-2026)
+# ---------------------------------------------------------------------------
+wta:
+  - slug: aryna_sabalenka
+    display_name: Aryna Sabalenka
+    grunt_quality: high
+    grunt_queries:
+      - "Aryna Sabalenka match highlights grunt 2024"
+      - "Sabalenka loudest grunts compilation"
+      - "Sabalenka Australian Open highlights grunting"
+    voice_queries:
+      - "Aryna Sabalenka press conference interview"
+
+  - slug: elena_rybakina
+    display_name: Elena Rybakina
+    grunt_quality: medium
+    grunt_queries:
+      - "Elena Rybakina match highlights grunt"
+    voice_queries:
+      - "Elena Rybakina press conference interview"
+
+  - slug: coco_gauff
+    display_name: Coco Gauff
+    grunt_quality: medium
+    grunt_queries:
+      - "Coco Gauff match highlights grunt"
+      - "Coco Gauff US Open highlights"
+    voice_queries:
+      - "Coco Gauff press conference interview"
+
+  - slug: iga_swiatek
+    display_name: Iga Swiatek
+    grunt_quality: medium
+    grunt_queries:
+      - "Iga Swiatek match highlights grunt"
+      - "Swiatek French Open highlights"
+    voice_queries:
+      - "Iga Swiatek press conference interview"
+
+  - slug: jessica_pegula
+    display_name: Jessica Pegula
+    grunt_quality: medium
+    grunt_queries:
+      - "Jessica Pegula match highlights grunt"
+    voice_queries:
+      - "Jessica Pegula press conference interview"
+
+  - slug: amanda_anisimova
+    display_name: Amanda Anisimova
+    grunt_quality: medium
+    grunt_queries:
+      - "Amanda Anisimova match highlights grunt"
+    voice_queries:
+      - "Amanda Anisimova press conference interview"
+
+  - slug: elina_svitolina
+    display_name: Elina Svitolina
+    grunt_quality: medium
+    grunt_queries:
+      - "Elina Svitolina match highlights grunt"
+    voice_queries:
+      - "Elina Svitolina press conference interview"
+
+  - slug: jasmine_paolini
+    display_name: Jasmine Paolini
+    grunt_quality: medium
+    grunt_queries:
+      - "Jasmine Paolini match highlights grunt"
+    voice_queries:
+      - "Jasmine Paolini press conference interview"
+
+  - slug: mirra_andreeva
+    display_name: Mirra Andreeva
+    grunt_quality: medium
+    grunt_queries:
+      - "Mirra Andreeva match highlights grunt"
+    voice_queries:
+      - "Mirra Andreeva interview press conference"
+
+  - slug: karolina_muchova
+    display_name: Karolina Muchova
+    grunt_quality: medium
+    grunt_queries:
+      - "Karolina Muchova match highlights grunt"
+    voice_queries:
+      - "Karolina Muchova press conference interview"
+
+  - slug: naomi_osaka
+    display_name: Naomi Osaka
+    grunt_quality: medium
+    grunt_queries:
+      - "Naomi Osaka match highlights grunt"
+    voice_queries:
+      - "Naomi Osaka press conference interview"
+
+  - slug: madison_keys
+    display_name: Madison Keys
+    grunt_quality: high
+    grunt_queries:
+      - "Madison Keys match highlights grunt"
+      - "Madison Keys Australian Open 2025 grunt"
+    voice_queries:
+      - "Madison Keys press conference interview"
+
+  - slug: jelena_ostapenko
+    display_name: Jelena Ostapenko
+    grunt_quality: high
+    grunt_queries:
+      - "Jelena Ostapenko match highlights grunt scream"
+      - "Ostapenko French Open highlights grunting"
+    voice_queries:
+      - "Jelena Ostapenko press conference interview"
+
+  - slug: leylah_fernandez
+    display_name: Leylah Fernandez
+    grunt_quality: medium
+    grunt_queries:
+      - "Leylah Fernandez match highlights grunt"
+    voice_queries:
+      - "Leylah Fernandez press conference interview"
+
+  - slug: emma_navarro
+    display_name: Emma Navarro
+    grunt_quality: medium
+    grunt_queries:
+      - "Emma Navarro match highlights grunt"
+    voice_queries:
+      - "Emma Navarro interview press conference"
+
+  - slug: marta_kostyuk
+    display_name: Marta Kostyuk
+    grunt_quality: medium
+    grunt_queries:
+      - "Marta Kostyuk match highlights grunt"
+    voice_queries:
+      - "Marta Kostyuk interview press conference"
+
+  - slug: emma_raducanu
+    display_name: Emma Raducanu
+    grunt_quality: medium
+    grunt_queries:
+      - "Emma Raducanu match highlights grunt"
+    voice_queries:
+      - "Emma Raducanu press conference interview"
+
+  - slug: sorana_cirstea
+    display_name: Sorana Cirstea
+    grunt_quality: medium
+    grunt_queries:
+      - "Sorana Cirstea match highlights grunt"
+    voice_queries:
+      - "Sorana Cirstea interview press conference"
+
+  - slug: zheng_qinwen
+    display_name: Zheng Qinwen
+    grunt_quality: high
+    grunt_queries:
+      - "Zheng Qinwen match highlights grunt"
+      - "Zheng Qinwen Olympic highlights grunt"
+    voice_queries:
+      - "Zheng Qinwen press conference interview"
+
+  - slug: maria_sakkari
+    display_name: Maria Sakkari
+    grunt_quality: high
+    grunt_queries:
+      - "Maria Sakkari match highlights grunt"
+      - "Sakkari grunting WTA rally"
+    voice_queries:
+      - "Maria Sakkari press conference interview"
+
+  - slug: marketa_vondrousova
+    display_name: Marketa Vondrousova
+    grunt_quality: medium
+    grunt_queries:
+      - "Marketa Vondrousova match highlights grunt"
+    voice_queries:
+      - "Marketa Vondrousova press conference interview"
+
+  - slug: sofia_kenin
+    display_name: Sofia Kenin
+    grunt_quality: medium
+    grunt_queries:
+      - "Sofia Kenin match highlights grunt"
+    voice_queries:
+      - "Sofia Kenin press conference interview"
+
+  - slug: dayana_yastremska
+    display_name: Dayana Yastremska
+    grunt_quality: medium
+    grunt_queries:
+      - "Dayana Yastremska match highlights grunt"
+    voice_queries:
+      - "Dayana Yastremska interview press conference"
+
+  - slug: barbora_krejcikova
+    display_name: Barbora Krejcikova
+    grunt_quality: medium
+    grunt_queries:
+      - "Barbora Krejcikova match highlights grunt"
+    voice_queries:
+      - "Barbora Krejcikova press conference interview"
+
+  - slug: daria_kasatkina
+    display_name: Daria Kasatkina
+    grunt_quality: medium
+    grunt_queries:
+      - "Daria Kasatkina match highlights grunt"
+    voice_queries:
+      - "Daria Kasatkina interview press conference"
+
+  - slug: katie_boulter
+    display_name: Katie Boulter
+    grunt_quality: medium
+    grunt_queries:
+      - "Katie Boulter match highlights grunt"
+    voice_queries:
+      - "Katie Boulter interview press conference"
+
+  - slug: beatriz_haddad_maia
+    display_name: Beatriz Haddad Maia
+    grunt_quality: medium
+    grunt_queries:
+      - "Beatriz Haddad Maia match highlights grunt"
+    voice_queries:
+      - "Beatriz Haddad Maia interview press conference"
+
+  - slug: yulia_putintseva
+    display_name: Yulia Putintseva
+    grunt_quality: medium
+    grunt_queries:
+      - "Yulia Putintseva match highlights grunt"
+    voice_queries:
+      - "Yulia Putintseva interview press conference"
+
+  - slug: ajla_tomljanovic
+    display_name: Ajla Tomljanovic
+    grunt_quality: medium
+    grunt_queries:
+      - "Ajla Tomljanovic match highlights grunt"
+    voice_queries:
+      - "Ajla Tomljanovic interview press conference"
+
+  - slug: anna_kalinskaya
+    display_name: Anna Kalinskaya
+    grunt_quality: medium
+    grunt_queries:
+      - "Anna Kalinskaya match highlights grunt"
+    voice_queries:
+      - "Anna Kalinskaya interview press conference"
+
+  - slug: liudmila_samsonova
+    display_name: Liudmila Samsonova
+    grunt_quality: medium
+    grunt_queries:
+      - "Liudmila Samsonova match highlights grunt"
+    voice_queries:
+      - "Liudmila Samsonova interview press conference"
+
+  - slug: elise_mertens
+    display_name: Elise Mertens
+    grunt_quality: medium
+    grunt_queries:
+      - "Elise Mertens match highlights grunt"
+    voice_queries:
+      - "Elise Mertens press conference interview"
+
+  - slug: ekaterina_alexandrova
+    display_name: Ekaterina Alexandrova
+    grunt_quality: medium
+    grunt_queries:
+      - "Ekaterina Alexandrova match highlights grunt"
+    voice_queries:
+      - "Ekaterina Alexandrova interview press conference"
+
+  - slug: veronika_kudermetova
+    display_name: Veronika Kudermetova
+    grunt_quality: medium
+    grunt_queries:
+      - "Veronika Kudermetova match highlights grunt"
+    voice_queries:
+      - "Veronika Kudermetova interview"
+
+  - slug: tatjana_maria
+    display_name: Tatjana Maria
+    grunt_quality: medium
+    grunt_queries:
+      - "Tatjana Maria match highlights grunt"
+    voice_queries:
+      - "Tatjana Maria interview press conference"
+
+  - slug: magda_linette
+    display_name: Magda Linette
+    grunt_quality: medium
+    grunt_queries:
+      - "Magda Linette match highlights grunt"
+    voice_queries:
+      - "Magda Linette interview press conference"
+
+  - slug: peyton_stearns
+    display_name: Peyton Stearns
+    grunt_quality: medium
+    grunt_queries:
+      - "Peyton Stearns match highlights grunt"
+    voice_queries:
+      - "Peyton Stearns interview press conference"
+
+  - slug: camila_osorio
+    display_name: Camila Osorio
+    grunt_quality: medium
+    grunt_queries:
+      - "Camila Osorio match highlights grunt"
+    voice_queries:
+      - "Camila Osorio interview press conference"
+
+  - slug: laura_siegemund
+    display_name: Laura Siegemund
+    grunt_quality: medium
+    grunt_queries:
+      - "Laura Siegemund match highlights grunt"
+    voice_queries:
+      - "Laura Siegemund interview press conference"
+
+  - slug: anastasia_potapova
+    display_name: Anastasia Potapova
+    grunt_quality: medium
+    grunt_queries:
+      - "Anastasia Potapova match highlights grunt"
+    voice_queries:
+      - "Anastasia Potapova interview press conference"
+
+  - slug: taylor_townsend
+    display_name: Taylor Townsend
+    grunt_quality: medium
+    grunt_queries:
+      - "Taylor Townsend match highlights grunt"
+    voice_queries:
+      - "Taylor Townsend interview press conference"
+
+  - slug: alycia_parks
+    display_name: Alycia Parks
+    grunt_quality: medium
+    grunt_queries:
+      - "Alycia Parks match highlights grunt"
+    voice_queries:
+      - "Alycia Parks interview press conference"
